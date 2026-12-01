@@ -26,7 +26,14 @@ SECRET_KEY = 'django-insecure-!d*)w5%izt9-*y!0pd=elwg6mz1w_8_v7-4d%4yw&0(mkv-=4y
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    'food-ordering-web-application-k7ls.onrender.com',
+    'localhost',
+    '127.0.0.1',
+]
+CSRF_TRUSTED_ORIGINS = [
+    'https://food-ordering-web-application-k7ls.onrender.com',
+]
 
 
 # Application definition
